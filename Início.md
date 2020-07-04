@@ -1,1 +1,0 @@
-Gameup é uma plataforma de gamificação para empresas.
